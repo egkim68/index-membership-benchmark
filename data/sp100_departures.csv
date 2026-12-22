@@ -1,0 +1,53 @@
+year,departing_company,announcement_found,replaced_by,announcement_date,source_type,source_url
+2009,Covidien,yes,MetLife,2009-05-28,news report of index provider notice,https://www.rttnews.com/963443/metlife-to-replace-covidien-in-s-p-100-fmc-technologies-to-replace-covidien-in-s-p-500-quick-facts.aspx
+2009,Johnson Controls International,yes,Monsanto,2009-03-05,index provider notice,https://uk.advfn.com/stock-market/NASDAQ/IWOV/share-news/Standard-Poors-Announces-Changes-to-U-S-Indices/36655856
+2009,Merrill Lynch,yes,Amazon.com or Costco,2008-12-23,"index provider notice, recorded in the original archive",https://uk.advfn.com/stock-market/NYSE/NCC/share-news/Standard-Poors-Announces-Changes-to-U-S-Indices/34818872
+2009,Schering-Plough,yes,Freeport-McMoRan,2009-10-29,index provider notice,https://www.advfn.com/stock-market/NYSE/SGP/stock-news/40125610/standard-poors-announces-changes-to-u-s-indices
+2009,Wachovia (First Union successor),yes,Amazon.com or Costco,2008-12-23,"index provider notice, recorded in the original archive",https://uk.advfn.com/stock-market/NYSE/NCC/share-news/Standard-Poors-Announces-Changes-to-U-S-Indices/34818872
+2009,Wyeth,yes,Twenty-First Century Fox (News Corp.),2009-10-01,news report of index provider notice,https://www.spokesman.com/stories/2009/oct/04/sp-removes-wyeth-from-indices-before-acquisition/
+2010,Burlington Northern Santa Fe,yes,Berkshire Hathaway,2010-01-26,news report of index provider notice,https://www.cnbc.com/2010/01/26/berkshire-hathaway-shares-soar-as-warren-buffett-joins-the-sp-500.html
+2011,Campbell's,no,,,,
+2011,NYSE Euronext,no,,,,
+2011,Regions Financial,no,,,,
+2011,Sara Lee,no,,,,
+2012,Avon Products,yes,Accenture,2012-03-09,index provider notice,https://press.spglobal.com/2012-03-09-S-P-Indices-Announces-Changes-to-U-S-Index
+2012,Entergy,yes,Lilly (Eli),2012-03-09,index provider notice,https://press.spglobal.com/2012-03-09-S-P-Indices-Announces-Changes-to-U-S-Index
+2012,Howmet Aerospace,yes,Simon Property Group,2012-03-09,index provider notice,https://press.spglobal.com/2012-03-09-S-P-Indices-Announces-Changes-to-U-S-Index
+2012,Sprint Nextel,yes,Starbucks,2012-03-09,index provider notice,https://press.spglobal.com/2012-03-09-S-P-Indices-Announces-Changes-to-U-S-Index
+2012,Weyerhaeuser,yes,eBay,2012-03-09,index provider notice,https://press.spglobal.com/2012-03-09-S-P-Indices-Announces-Changes-to-U-S-Index
+2012,Xerox,yes,Anadarko Petroleum,2012-03-09,index provider notice,https://press.spglobal.com/2012-03-09-S-P-Indices-Announces-Changes-to-U-S-Index
+2013,Baker Hughes,yes,American International Group,2013-06-03,news report of index provider notice,https://atarde.com.br/economia/gm-vai-substituir-a-heinz-no-sp-500-e-sp-100-519606
+2013,Dell Computer,yes,AbbVie,2012-12-20,"index provider notice, recorded in the original archive",https://press.spglobal.com/2012-12-20-AbbVie-Set-to-Join-S-P-100-500-Federated-Investors-Set-to-Join-S-P-MidCap-400-ITT-Educational-Services-Procera-Networks-to-Join-S-P-SmallCap-600
+2013,H. J. Heinz,yes,General Motors,2013-06-03,news report of index provider notice,https://atarde.com.br/economia/gm-vai-substituir-a-heinz-no-sp-500-e-sp-100-519606
+2013,Williams Companies,yes,Meta Platforms (Facebook),2013-12-11,index provider notice,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/67155_fbshuf252426100.pdf
+2014,American Electric Power,yes,Biogen Idec,2014-03-14,index provider notice,https://press.spglobal.com/2014-03-14-Biogen-Idec-Set-to-Join-the-S-P-100-Keurig-Green-Mountain-to-Join-the-S-P-500-Changes-to-the-S-P-MidCap-400-and-the-S-P-SmallCap-600
+2015,Apache,yes,Allergan plc (Actavis),2015-03-13,index provider notice,https://press.spglobal.com/2015-03-13-Celgene-Kinder-Morgan-and-Actavis-Set-to-Join-the-S-P-100-Several-Constituent-Changes-Announced-for-S-P-500-S-P-MidCap-400-and-S-P-SmallCap-600
+2015,Baxter International,yes,Booking Holdings (Priceline),2015-06-19,index provider notice,https://press.spglobal.com/2015-06-19-The-Priceline-Group-Set-to-Join-the-S-P-100-Baxalta-to-Join-the-500-Other-Changes-to-S-P-MidCap-400-S-P-SmallCap-600
+2015,eBay,yes,PayPal Holdings,2015-07-14,index provider notice,https://press.spglobal.com/2015-07-14-PayPal-Holdings-Set-to-Join-S-P-100-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600
+2015,Freeport-McMoRan,yes,Celgene,2015-03-13,index provider notice,https://press.spglobal.com/2015-03-13-Celgene-Kinder-Morgan-and-Actavis-Set-to-Join-the-S-P-100-Several-Constituent-Changes-Announced-for-S-P-500-S-P-MidCap-400-and-S-P-SmallCap-600
+2015,Hewlett-Packard,yes,BlackRock,2015-10-27,index provider notice,https://press.spglobal.com/2015-10-27-Blackrock-Set-to-Join-the-S-P-100-Hewlett-Packard-Enterprise-to-Join-the-S-P-500-Others-to-Join-S-P-MidCap-400-S-P-SmallCap-600
+2015,National Oilwell Varco,yes,Kinder Morgan,2015-03-13,index provider notice,https://press.spglobal.com/2015-03-13-Celgene-Kinder-Morgan-and-Actavis-Set-to-Join-the-S-P-100-Several-Constituent-Changes-Announced-for-S-P-500-S-P-MidCap-400-and-S-P-SmallCap-600
+2016,Anadarko Petroleum,yes,Duke Energy,2016-03-11,index provider notice,https://press.spglobal.com/2016-03-11-Danaher-Duke-Energy-and-NextEra-Energy-Set-to-Join-the-S-P-100
+2016,Devon Energy,yes,Danaher,2016-03-11,index provider notice,https://press.spglobal.com/2016-03-11-Danaher-Duke-Energy-and-NextEra-Energy-Set-to-Join-the-S-P-100
+2016,EMC Corporation,yes,Kraft Heinz,2016-08-31,index provider notice,https://www.prnewswire.com/news-releases/kraft-heinz-set-to-join-sp-100-charter-communications-to-join-sp-500-300321081.html
+2016,Norfolk Southern,yes,NextEra Energy,2016-03-11,index provider notice,https://press.spglobal.com/2016-03-11-Danaher-Duke-Energy-and-NextEra-Energy-Set-to-Join-the-S-P-100
+2017,DuPont,yes,Charter Communications,2017-08-24,index provider notice,https://press.spglobal.com/2017-08-24-Charter-Communications-Set-to-Join-S-P-100-Quintiles-IMS-Holdings-and-SBA-Communications-to-Join-S-P-500
+2018,Monsanto,yes,Netflix,2018-06-04,index provider notice,https://press.spglobal.com/2018-06-04-Netflix-Set-to-Join-S-P-100-Twitter-to-Join-S-P-500-REGENXBIO-to-Join-S-P-SmallCap-600
+2018,Time Warner,yes,Nvidia,2018-06-15,index provider notice,https://www.spice-indices.com/idpfiles/spice-assets/resources/public/documents/727360_time1fleet5nvid14.pdf
+2019,Celgene,yes,Thermo Electron (Thermo Fisher),2019-11-19,index provider notice,https://press.spglobal.com/2019-11-19-Thermo-Fisher-Scientific-Set-to-Join-S-P-100-ServiceNow-to-Join-S-P-500
+2019,Halliburton,yes,Dow,2019-03-26,index provider notice,https://press.spglobal.com/2019-03-26-Dow-Set-to-Join-S-P-500-and-S-P-100-Brighthouse-Financial-and-Trex-Company-to-Join-S-P-MidCap-400-Pitney-Bowes-and-Xenia-Hotels-Resorts-to-Join-S-P-SmallCap-600
+2019,Twenty-First Century Fox,yes,Adobe Systems,2019-03-14,index provider notice,https://press.spglobal.com/2019-03-14-Fox-Set-to-Join-S-P-500-Adobe-to-Join-S-P-100
+2020,Allergan plc,yes,Salesforce,2020-05-06,index provider notice,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20200506-1138565/1138565_dexdomino456capristor.pdf
+2020,Occidental Petroleum,yes,Tesla,2020-12-11,index provider notice,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20201211-1277389/1277389_tes15aircaivspindnkn4.pdf
+2020,Raytheon Company,yes,American Tower,2020-03-31,index provider notice,https://press.spglobal.com/2020-03-31-Otis-Worldwide-and-Carrier-Global-Set-to-Join-S-P-500-American-Tower-to-Join-S-P-100-and-Macys-to-Join-S-P-SmallCap-600
+2021,Allstate,yes,Avago Technologies (Broadcom),2021-03-12,index provider notice,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210312-1336360/1336360_march2021-5146-shuf-pr.pdf
+2021,Kinder Morgan,yes,T-Mobile US,2021-03-12,index provider notice,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210312-1336360/1336360_march2021-5146-shuf-pr.pdf
+2021,Schlumberger,yes,Linde plc,2021-03-12,index provider notice,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210312-1336360/1336360_march2021-5146-shuf-pr.pdf
+2022,Biogen Idec,yes,The Charles Schwab Corporation,2022-03-04,index provider notice,https://press.spglobal.com/2022-03-04-Charles-Schwab-Set-to-Join-S-P-100-BellRing-Brands-to-Join-S-P-MidCap-400-Cerence-to-Join-S-P-SmallCap-600
+2022,DuPont,yes,Advanced Micro Devices,2022-09-02,index provider notice,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20220902-1455498/1455498_100amdshuffsept2022-546.pdf
+2023,Walgreens Boots Alliance,yes,Deere & Company,2023-09-01,index provider notice,https://www.prnewswire.com/news-releases/blackstone-and-airbnb-set-to-join-sp-500-others-to-join-sp-100-sp-midcap-400-and-sp-smallcap-600-301916307.html
+2024,Exelon,yes,Intuit,2024-03-01,index provider notice,"https://press.spglobal.com/2024-03-01-Super-Micro-Computer-and-Deckers-Outdoor-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400-and-S-P-SmallCap-600"
+2025,Charter Communications,yes,Uber,2025-09-05,index provider notice,https://www.nasdaq.com/press-release/applovin-robinhood-markets-and-emcor-group-set-join-sp-500-others-join-sp-100-sp
+2025,Dow,yes,Palantir Technologies,2025-03-07,index provider notice,https://press.spglobal.com/2025-03-07-DoorDash%2C-TKO-Group-Holdings%2C-Williams-Sonoma-and-Expand-Energy-Set-to-Join-S-P-500-Others-to-Join-S-P-100%2C-S-P-MidCap-400-and-S-P-SmallCap-600
+2025,Ford Motor Company,yes,ServiceNow,2025-03-07,index provider notice,https://press.spglobal.com/2025-03-07-DoorDash%2C-TKO-Group-Holdings%2C-Williams-Sonoma-and-Expand-Energy-Set-to-Join-S-P-500-Others-to-Join-S-P-100%2C-S-P-MidCap-400-and-S-P-SmallCap-600
+2025,Kraft Heinz,yes,Intuitive Surgical,2025-03-07,index provider notice,https://press.spglobal.com/2025-03-07-DoorDash%2C-TKO-Group-Holdings%2C-Williams-Sonoma-and-Expand-Energy-Set-to-Join-S-P-500-Others-to-Join-S-P-100%2C-S-P-MidCap-400-and-S-P-SmallCap-600

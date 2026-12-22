@@ -1,0 +1,370 @@
+# yymmdd index: added>deleted; ...  Company names are shortened and follow name changes.
+# ~ row absent from one official file and taken from the partner index; ? entry date absent from the official file
+090106 250: McBride>ImperialEnergy
+090109 250: JPMAsian>Pennon
+090109 100: ~Pennon>BritishEnergy
+090119 250: EmeraldEnergy>BalfourBeatty
+090119 100: ~BalfourBeatty>HBOS
+090323 100: FCIT>3i; Fresnillo>FirstGroup; Intertek>LSE; Lonmin>Wolseley; Petrofac>Tate
+090323 250: Tate>Fresnillo; LSE>Lonmin; Wolseley>Petrofac; FirstGroup>Intertek; 3i>FCIT; Aricom>Wincanton; PremierFoods>Spice; AltInvStrat>SIG; Pace>Hampson; SDL>Shanks; Evolution>Hibu; Stobart>ITE; Hansard>MWTops; Computacenter>Elementis; SThree>GemDiamonds; TaylorWimpey>Punch; EdinUKTracker>CLS; PolarTech>Brixton; Vectura>Candover; BlueBay>Cattles
+090422 250: Petropavlovsk>Aricom
+090622 100: 3i>Amlin; LSE>Drax; Wolseley>Whitbread
+090622 250: Drax>Wolseley; Amlin>3i; Whitbread>LSE; Lancashire>FinsburyWW; SIG>FCEurotrust; Punch>BaringEE; BPP>IPF; Ecofin>AltInvStrat; Hibu>Hansard; Shanks>TelecomPlus
+090730 250: Howden>BPP
+090903 250: Grainger>Venture
+090910 250: GemDiamonds>Burberry
+090910 100: Burberry>ThomsonReuters
+090921 100: Rentokil>BalfourBeatty; Segro>FCIT; Whitbread>Pennon
+090921 250: BalfourBeatty>Segro; FCIT>Whitbread; Pennon>Rentokil; StModwen>SDL; TrinityMirror>AbsReturn; Paragon>JPMEuroGrowth; Imagination>Novae; IPF>EdinUKTracker; Avis>Fisher; Northgate>Mouchel; Lamprell>GSDynamic
+091009 250: Laird>EmeraldEnergy
+091105 100: ~Resolution>FriendsProvident
+091221 100: Aggreko>Rentokil
+091221 250: Rentokil>Aggreko; Booker>Vectura; GenesisEM>Chaucer; Unite>Avis; Fenner>MorganSindall
+100208 250: SDL>ARM
+100208 100: ~ARM>Cadbury
+100322 100: Investec>Resolution
+100322 250: Resolution>Investec; Afren>Interserve; Hansen>Evolution; Gartmore>Paypoint; Senior>ThamesRiver; ITE>Northgate; Hansteen>PVCrystalox
+100330 250: TalkTalk>CarphoneOld; CWC>Dechra
+100409 250: EnQuest>NorthernFoods
+100512 250: CapCo>888
+100621 100: AfricanBarrick>LSE; Essar>ThomasCook
+100621 250: ThomasCook>Ecofin; LSE>MelroseRes; Centamin>Brewin; SuperGroup>Dunedin; FidChina>JPMJapanese; CPP>FCAM; JDSports>TrinityMirror; Promethean>HMV
+100709 250: MelroseRes>VT
+100827 250: Devro>Arriva
+100903 250: Elementis>Chloride
+100914 250: YuleCatto>Connaught
+100920 100: Resolution>CWW; Tomkins>HomeRetail; Weir>Segro
+100920 250: Segro>Resolution; HomeRetail>Tomkins; CWW>Weir; Phoenix>Hansteen; Jupiter>GemDiamonds; Ocado>Eaga; Kenmare>Promethean; Avis>Game
+100924 250: Sportingbet>GKN
+100924 100: ~GKN>Tomkins
+100929 250: Herald>Dana
+101015 250: SchroderAP>DimensionData
+101104 250: JPMRussian>SSL
+101215 250: FCAM>BSS
+101217 250: Brewin>BlueBay
+101220 100: IMI>Cobham
+101220 250: Cobham>IMI; Betfair>Hibu; AZElec>MelroseRes; LondonStamford>Xchanging; Exillon>Wiseman
+110209 250: GemDiamonds>Wellstream
+110314 250: RPC>BritInsurance
+110321 100: Wood>Bunzl; ITV>AllianceTrust; Hargreaves>AfricanBarrick
+110321 250: Bunzl>Wood; AllianceTrust>ITV; AfricanBarrick>Hargreaves; Kofax>Hansen; Northgate>McBride; Hansteen>Sportingbet
+110404 250: AngloPacific>Gartmore
+110525 250: Invensys>CPP
+110525 100: Glencore>Invensys
+110602 250: TelecomPlus>ForthPorts
+110620 100: Tate>TUITravel
+110620 250: TUITravel>Tate; NWR>SchroderAP; Perform>HelicalBar
+110803 250: Spirit>Punch
+110919 100: Ashmore>Wood; Bunzl>3i
+110919 250: Wood>Ashmore; 3i>Bunzl; Ophir>JKX; Cape>FidSpecial; Kentz>Spirit; OxfordInst>Kofax; Hansen>StModwen; Interserve>Keller; KCOM>EnterpriseInns
+111003 250: AlliedGold>Avis
+111007 250: Galliford>Meggitt
+111007 100: Meggitt>Autonomy
+111011 250: PersonalAssets>Hansen
+111014 250: Diploma>Northumbrian
+111219 100: CRH>Inmarsat; Evraz>Investec; Polymetal>Lonmin
+111219 250: Lonmin>SThree; Investec>Pace; Inmarsat>ThomasCook; Bumi>Mothercare; JLIF>PremierFoods
+120113 250: Paypoint>Charter
+120319 100: Croda>Cairn; AberdeenAM>Essar
+120319 250: Cairn>Croda; Essar>AberdeenAM; PetraD>Unite; Ruspetro>Impax; NBGlobal>JPMEuroSmall; Avocet>AlliedGold
+120601 250: IPGroup>Misys
+120618 100: Babcock>Man
+120618 250: Man>Babcock; Dechra>DMGT; NMC>Lamprell; BankGeorgia>Darty; TedBaker>AngloPacific; Menzies>JPMRussian; Utilico>SuperGroup; Raven>Northgate; Anite>Exillon
+120629 250: Dialight>Pennon
+120629 100: Pennon>IntlPower
+120727 250: WorldwideHC>CWW
+120820 250: StModwen>Logica
+120924 100: Melrose>ICAP; Wood>Ashmore
+120924 250: Ashmore>Melrose; ICAP>Wood; Playtech>Cape; Pace>JPMAsian; SuperGroup>GemDiamonds; Unite>Avocet; Workspace>Aquarius
+121219 250: Alent>
+121221 250: >NMC
+121224 100: TUITravel>Pennon
+121224 250: DirectLine>TUITravel; Pennon>Shanks; UDG>Ruspetro; EnterpriseInns>Talvivaara
+130318 100: Easyjet>Intu; LSE>Kaz
+130318 250: Kaz>Easyjet; Intu>LSE; ThomasCook>JDSports; 888>BritishAssets; NMC>Raven; Keller>Stobart
+130327 250: Fisher>Aegis
+130501 250: SchroderAP>WilliamHill
+130501 100: ~WilliamHill>Xstrata
+130624 100: Persimmon>Evraz; TravisPerkins>Polymetal
+130624 250: Polymetal>TravisPerkins; DCC>Persimmon; Evraz>HeritageOil; Esure>SDL; Countrywide>NWR; CrestN>Petropavlovsk; Xaar>Dexion
+130923 100: CCHBC>Wood; SportsDirect>ENRC; Mondi>Serco
+130923 250: Wood>SportsDirect; ENRC>Mondi; Serco>Utilico; Partnership>Bumi; AlNoor>Anite; EntOne>JPMIndian; Greencore>Salamander
+131030 250: Hellermann>ENRC
+131223 100: RoyalMail>Croda; Ashtead>Vedanta
+131223 250: Merlin>Ashtead; Croda>Menzies; Vedanta>Greggs; CPWN>Hochschild; Grafton>SchroderAP; Foxtons>Chemring; Riverstone>Carpetright; JDSports>Dialight
+140116 250: Northgate>Invensys
+140324 100: Barratt>Amec; StJames>Tate
+140324 250: Amec>StJames; Tate>Barratt; JustRet>EdinDragon; Infinis>Devro; HeritageOil>Kenmare
+140509 250: Caracal>FCAM; Cineworld>AZElec
+140515 250: Redefine>Essar
+140623 100: 3i>Melrose; Intu>WilliamHill
+140623 250: WilliamHill>3i; Melrose>Intu; JustEat>MurrayInc; AO>Herald; PetsHome>Merchants; KennedyW>Partnership; BRIT>KCOM; Poundland>888
+140630 250: Exova>HeritageOil
+140708 250: Hochschild>Caracal
+140807 250: StockSpirits>DixonsRetail
+140822 250: Circassia>Kentz
+140922 100: DirectLine>Barratt; CPWN>Rexam
+140922 250: Barratt>DirectLine; Rexam>CPWN; Saga>Circassia; Nostrum>Imagination; TSB>DairyCrest; SSP>BHGlobal; Zoopla>ITE; Spire>Exova; CardFactory>Xaar
+141113 250: DairyCrest>Perform
+141217 100: TUIAG>TUITravel
+141222 100: Barratt>IMI; TaylorWimpey>Petrofac
+141222 250: IMI>Barratt; Petrofac>TaylorWimpey; Spirit>Fenner; JimmyChoo>Foxtons; AlliedMinds>Spirent; CLS>Ferrexpo; Greggs>EnQuest; Game>Hochschild
+141229 250: Indivior>StockSpirits
+150323 100: Hikma>Tullow
+150323 250: Tullow>Hikma; AA>OxfordInst; VirginMoney>Game; Imagination>Afren
+150413 250: Clarkson>Merlin
+150413 100: Merlin>Resolution
+150501 250: FinsburyGI>Catlin
+150529 250: Foxtons>BRIT
+150608 250: Tritax>Domino
+150622 100: Inmarsat>Aggreko
+150622 250: Aggreko>Inmarsat; BM>Soco; AutoTrader>Imagination; Aldermore>LawDeb; Shawbrook>PersonalAssets; Woodford>Infinis; JohnLaing>BRWorldMining; Wizz>DeLaRue; Onesavings>RPS
+150623 250: Vectura>Spirit
+150703 250: GCPInfra>TSB
+150813 250: Marshalls>CSR
+150817 250: Lookers>Colt
+150921 100: Berkeley>Weir
+150921 250: Weir>Berkeley; Sophos>Fisher; Circassia>PremierFarnell; P2P>Lonmin
+151027 250: Safestore>Synergy
+151124 250: DFS>Alent
+151218 250: HarbourVest>Hellermann
+151221 100: Worldpay>G4S; Provident>Morrison; DCC>Meggitt
+151221 250: G4S>Provident; Morrison>DCC; Meggitt>Foxtons; Hastings>Hunting; Assura>Kaz; Ibstock>PetraD; TRIG>PremierOil
+151224 250: NCC>Pace
+160115 250: Pendragon>Telecity
+160126 250: Polypipe>Bwin
+160201 250: 888>Amlin
+160203 250: Betfair>Betfair
+160215 250: PersonalAssets>Rexam
+160215 100: Rexam>BG
+160321 100: Betfair>Smiths; AlNoor>Hikma; Morrison>AberdeenAM; Informa>SportsDirect
+160321 250: Smiths>Betfair; Hikma>AlNoor; AberdeenAM>Morrison; SportsDirect>Informa; Paysafe>888; McCarthy>Poundland; Kaz>Nostrum; Softcat>EnterpriseInns
+160516 250: Darty>CWC
+160620 100: Hikma>Inmarsat
+160620 250: Smurfit>Hikma; Inmarsat>Lookers; CYBG>Melrose; Metro>Northgate; Countryside>Ophir; Ascential>Interserve; CMC>JimmyChoo; HillSmith>Highbridge
+160630 250: Hochschild>Smiths
+160630 100: Smiths>Rexam
+160722 250: Fisher>Darty
+160901 250: GreencoatUK>HomeRetail
+160905 250: JPMIndian>MicroFocus
+160905 100: MicroFocus>ARM
+160919 100: Polymetal>Berkeley
+160919 250: Berkeley>Polymetal; GVC>Pendragon; Hunting>Circassia
+161005 250: PremierFarnell>Croda
+161005 100: ~Croda>SABMiller
+161017 250: PetraD>PremierFarnell
+161219 100: ConvaTec>TravisPerkins; Smurfit>Polymetal
+161219 250: TravisPerkins>Smurfit; Polymetal>NCC; Ferrexpo>DFS; Nostrum>Laird; NewRiver>Countrywide
+170320 100: ScottishMort>Capita; Rentokil>CPWN
+170320 250: Capita>ScottishMort; CPWN>Rentokil; Syncona>BrownN; Sanne>IPF; Northgate>CMC
+170530 250: Stobart>Henderson
+170619 100: G4S>Hikma; Segro>Intu
+170619 250: Melrose>G4S; Hikma>Segro; Intu>Debenhams; Pershing>Keller; Sirius>AO; Coats>AlliedMinds; TBC>BHMacro; FDM>SVG
+170703 250: BrownN>Atkins
+170718 250: VietnamEnt>Shawbrook
+170814 250: JimmyChoo>AberdeenAM
+170911 250: Equiniti>Berendsen
+170918 100: NMC>RoyalMail; Berkeley>Provident
+170918 250: RoyalMail>NMC; Alfa>Berkeley; 888>Northgate; Sequoia>PetraD; Provident>Carillion
+171009 250: Shanks>Amec
+171020 250: Herald>KennedyW
+171031 250: JupiterEuro>JimmyChoo
+171218 100: SmithDS>ConvaTec; JustEat>Merlin; Halma>Babcock
+171218 250: ConvaTec>SmithDS; Merlin>JustEat; Babcock>Halma; BCA>P2P; RHI>Paypoint; TIFluid>Nostrum; Purecircle>RestaurantGrp; FCGlobalSmall>Electra
+171220 250: SchroderAP>Paysafe
+180115 100: Evraz>Worldpay
+180115 250: Fenner>Evraz
+180305 250: VinaCapital>Booker
+180314 250: >Aldermore
+180319 100: RoyalMail>Hammerson
+180319 250: Hammerson>RoyalMail; ContourGlobal>Mitie; Bakkavor>AfricanBarrick; PantheonIntl>BrownN; GamesWorkshop>Hansteen; CharterCourt>Vectura; OnTheBeach>AA; BGJapan>Dignity
+180326 250: JPMJapanese>Ladbrokes
+180424 100: Melrose>GKN
+180424 250: PrimaryHealth>Melrose
+180530 250: FidSpecial>Fenner
+180615 250: AA>UBM
+180618 100: Ocado>AlNoor; GVC>G4S
+180618 250: AlNoor>Ocado; G4S>GVC; Integrafin>PetsHome; Laird>Marstons; Energean>Woodford; PremierOil>Purecircle
+180626 250: Hilton>Laird
+180628 100: Rightmove>OldMutual
+180628 250: Quilter>Rightmove
+180711 250: Keller>Zoopla
+180808 250: BRSmaller>Fidessa
+180906 250: Spirent>Vedanta
+180924 250: Avast>Redefine; Plus500>McCarthy; Vivo>Shanks; Amigo>Alfa
+180928 250: EnterpriseInns>JLIF
+181012 100: Wood>Sky
+181012 250: ?BBGI>Wood
+181015 250: HGCapital>VirginMoney
+181102 250: Woodford>ICAP
+181113 250: CivitasSH>Woodford
+181219 250: RestaurantGrp>Esure
+181224 100: Hiscox>JustEat; Spirax>RoyalMail; Hikma>Shire
+181224 250: JustEat>Hiscox; AstonMartin>Spirax; RoyalMail>OnTheBeach; FundingCircle>AA; Smithson>Spire; AfricanBarrick>Kier; Woodford>Keller; McCarthy>ThomasCook; ?ApaxGlobal>Hikma
+181231 100: AutoTrader>Randgold
+181231 250: Sabre>AutoTrader
+190318 100: Phoenix>GVC; JustEat>Wood
+190318 250: GVC>Phoenix; Wood>JustEat; AJBell>EdinDragon; Kier>Halfords; PetsHome>SuperGroup
+190401 250: LawDeb>JardineLT
+190415 250: NextEnergy>DairyCrest
+190624 100: JDSports>Hikma; Aveva>Easyjet
+190624 250: Hikma>JDSports; Easyjet>Aveva; NetworkIntl>888; Future>CivitasSH; PPHE>Saga; Kainos>JustRet; 4imprint>Stobart; Paypoint>Indivior; Marstons>Kier
+190701 250: OxfordInst>RPC
+190819 250: PureTech>BTG
+190917 250: SchroderOI>AfricanBarrick
+190918 250: GCPStudent>Millennium
+190923 100: Polymetal>MarksSpencer; Hikma>MicroFocus; Meggitt>DirectLine
+190923 250: DirectLine>Polymetal; MicroFocus>Hikma; MarksSpencer>Meggitt; Airtel>Intu; Trainline>Metro; Finablr>TedBaker; SiriusRE>Woodford; WatchesSw>FundingCircle; Foresight>Amigo
+191007 250: HendersonSmaller>CharterCourt
+191023 100: ~MandG>JustEat
+191023 250: JustEat>Sirius
+191031 250: ICGEnterprise>GreeneKing
+191104 250: 888>Merlin
+191106 250: P2P>BCA
+191206 250: BRWorldMining>Inmarsat
+191223 100: JustEat>Fresnillo; Easyjet>Hiscox
+191223 250: Fresnillo>JustEat; Hiscox>Easyjet; HeliosTowers>CardFactory; CandC>NBGlobal; LXI>Riverstone
+200106 250: JustRet>EntOne
+200117 250: ITE>Cobham
+200205 100: JETakeaway>JustEat
+200227 250: MorganSindall>Sophos
+200302 250: Avon>EnterpriseInns
+200316 250: NinetyOne>
+200323 100: IntermediateCap>Kingfisher; Pennon>TUIAG; Fresnillo>NMC
+200323 250: Kingfisher>IntermediateCap; TUIAG>Pennon; >Fresnillo; Gamesys>Hunting; Biffa>NewRiver; Chemring>RestaurantGrp; Petropavlovsk>Tullow; Impax>888; Forterra>SIG; Hipgnosis>Finablr; XPPower>Galliford; >PremierOil
+200427 250: AllianzTech>
+200507 250: >Daejan
+200622 100: Avast>Easyjet; GVC>Meggitt; Kingfisher>Centrica; Homeserve>Carnival
+200622 250: Easyjet>Avast; Meggitt>GVC; Centrica>Kingfisher; Carnival>Homeserve; Calisen>Bakkavor; BBHealthcare>Forterra; Liontrust>JPMIndian; CivitasSH>Elementis; AO>McCarthy; ScotAmerican>Marstons; OxfordBiomed>Stagecoach; JLEN>Senior; 888>ITE
+200921 100: BM>ITV
+200921 250: ITV>BM; >TempleBar; CMC>Barr; Indivior>PPHE; DiversifiedEn>BankGeorgia; PremierFoods>Paypoint; SDL>Equiniti; Vectura>Hammerson; BGUSGrowth>GoAhead; JPMEuroSmall>
+201106 250: BGShinNippon>SDL
+201116 250: JTC>Hastings
+201120 250: MurrayInc>PerpetualIG
+201221 100: Pershing>Homeserve
+201221 250: Homeserve>Pershing; Hammerson>ScottishInv; Elementis>Fisher
+210312 250: Tullow>Calisen; TempleBar>TalkTalk
+210315 250: NCC>P2P
+210322 100: Weir>Morrison; Renishaw>Pennon
+210322 250: DrMartens>Weir; Morrison>Renishaw; Pennon>NextEnergy; Bytes>FCComProp; Chrysalis>Petrofac
+210401 250: Mitie>WilliamHill
+210409 250: RestaurantGrp>G4S
+210414 250: Northgate>Kaz
+210428 250: Wickes>
+210504 250: >TBC
+210528 100: RoyalMail>RSA
+210528 250: Volution>BBAAviation; Tyman>RoyalMail
+210621 100: ITV>Renishaw
+210621 250: Renishaw>ITV; Moonpig>Sabre; Trustpilot>Provident; AuctionTech>Foresight; Spire>JLEN
+210806 250: TrinityMirror>StModwen; PremierOil>UDG
+210810 250: Discoverie>Aggreko
+210920 100: Morrison>JETakeaway; Meggitt>Weir
+210920 250: Weir>Morrison; EndeavourM>Meggitt; Darktrace>TempleBar; Bridgepoint>CivitasSH; Molten>Tullow; BalticClass>Wickes; BRThrogmorton>Avon
+210921 250: BHMacro>Vectura
+210922 250: SDCL>JohnLaing
+211001 250: TritaxEuro>Gamesys
+211027 100: Darktrace>Morrison
+211027 250: TBC>Darktrace
+211220 100: Dechra>Darktrace; RSGroup>JohnsonMatthey
+211220 250: CapitalGearing>GCPStudent; Darktrace>AO; JohnsonMatthey>Dechra; Petershill>RSGroup; Provident>RestaurantGrp
+220131 100: Airtel>BHP
+220131 250: FCComProp>Airtel
+220321 100: EndeavourM>Evraz; Howden>Polymetal
+220321 250: Clipper>BGShinNippon; NBPrivate>Capita; SLPrivateEq>Cineworld; Ruffer>EndeavourM; TempleBar>Howden; Tullow>Petropavlovsk; UrbanLog>TrinityMirror
+220512 100: PremierOil>Wolseley
+220512 250: Petrofac>PremierOil
+220524 250: JLEN>Clipper
+220620 100: Centrica>ITV; Unite>RoyalMail
+220620 250: ASOS>BGUSGrowth; BankGeorgia>Centrica; ITV>OxfordBiomed; Merchants>PureTech; RoyalMail>Rank; SupermarketInc>Trustpilot; TargetHC>Unite
+220718 100: Haleon>
+220721 100: >PremierOil
+220721 250: PremierOil>Hochschild
+220725 250: HomeREIT>Vivo
+220801 250: Foresight>Ultra
+220804 250: JPMGlobalGI>Sanne
+220912 100: Homeserve>Avast
+220912 250: ?Videndum>Homeserve
+220913 100: SportsDirect>Meggitt
+220913 250: >SportsDirect
+220919 100: ConvaTec>StandardLife; FCIT>Hikma; PremierOil>Howden
+220919 250: StandardLife>Chrysalis; BluefieldSol>ConvaTec; Hikma>FCIT; Howden>Greencore; NextEnergy>PremierOil; PureTech>Provident; TwentyfourInc>Tyman; WarehouseREIT>XPPower
+220927 250: JPMIndian>Brewin
+221111 250: RPS>Countryside
+221124 250: Octopus>Euromoney
+221219 100: StandardLife>Dechra; Beazley>PremierOil; Weir>IntermediateCap
+221219 250: Barr>ContourGlobal; Dechra>StandardLife; Digital9>Beazley; PremierOil>HomeREIT; IntermediateCap>Petrofac; EuropeanSC>Weir
+230104 100: JohnsonMatthey>Homeserve
+230104 250: Keller>JohnsonMatthey
+230118 100: Hiscox>Aveva
+230118 250: Senior>Hiscox
+230123 250: Bakkavor>RPS
+230127 250: PacificHor>Biffa
+230131 250: Hunting>MicroFocus
+230306 250: SThree>Shaftesbury
+230320 250: Ithaca>888; Provident>Moonpig
+230425 250: Dowlais>NCC
+230525 250: BRGreaterEuro>AlNoor
+230619 100: IMI>BritishLand
+230619 250: BritishLand>ASOS; Capita>Cairn; Empiric>Hunting; MeGroup>IMI; NorthAtlantic>Tullow; Tyman>Videndum
+230918 100: Dechra>StandardLife; Diploma>Hiscox; Hikma>JohnsonMatthey; MarksSpencer>Persimmon
+230918 250: 888>Capita; StandardLife>CMC; Breedon>Dechra; CABPay>Diploma; Ceres>Hikma; ForesightGrp>MarksSpencer; Hiscox>Molten; JohnsonMatthey>YuleCatto; Moonpig>Provident; Persimmon>WarehouseREIT
+230925 100: Howden>CRH
+230925 250: Hunting>Howden
+231218 100: IntermediateCap>Hargreaves
+231218 250: AO>888; EdinDragon>CABPay; Hargreaves>Ceres; Hochschild>CLS; PPHE>Digital9; Trustpilot>IntermediateCap; Tullow>Liontrust
+240116 100: Persimmon>Dechra
+240116 250: BGUSGrowth>Persimmon
+240305 250: HollywoodBowl>LXI
+240318 100: Easyjet>EndeavourM
+240318 250: EndeavourM>Easyjet; Kier>FDM; Wincanton>Tullow
+240429 250: CMC>Wincanton
+240516 250: Greencore>UKCommProp
+240531 100: Hargreaves>Betfair
+240531 250: Molten>Hargreaves
+240603 250: Brunner>TUIAG
+240624 100: Darktrace>Ocado; LondonStamford>RSGroup; Vistry>StJames
+240624 250: Alfa>Indivior; AlphaGrp>Darktrace; Ocado>Ferrexpo; Shanks>LondonStamford; RSGroup>NationalExpress; StJames>Octopus; XPS>Vistry
+240708 100: EndeavourM>Smurfit
+240708 250: Goodwin>EndeavourM
+240729 250: HendersonEuro>Hipgnosis
+240801 250: Bloomsbury>Tyman
+240822 250: PolarGlobFin>Redrow
+240910 250: Harworth>NetworkIntl
+240923 100: Hiscox>Burberry
+240923 250: Burberry>DiversifiedEn; RaspberryPi>Hiscox
+240930 250: PRSREIT>CYBG
+241001 100: BritishLand>Darktrace
+241001 250: >BritishLand
+241009 250: Chrysalis>Ascential
+241014 250: Ceres>Witan
+241115 250: Paypoint>FCComProp
+241122 250: Metro>Centamin
+241210 250: NationalExpress>TritaxEuro
+241223 100: AllianceTrust>BM; GamesWorkshop>SportsDirect; StJames>Vistry
+241223 250: BM>AllianceTrust; Deliveroo>Ceres; DiversifiedEn>CloseBros; Ferrexpo>GamesWorkshop; SportsDirect>PureTech; OxfordNano>PZCussons; Vistry>StJames
+250117 250: PollenGroup>Britvic
+250203 100: PolarTech>SmithDS
+250203 250: ASOS>PolarTech
+250218 250: InvescoAsia>EdinDragon
+250324 100: CCEP>BritishLand; Babcock>Hargreaves
+250324 250: BritishLand>Essentra; CloseBros>SThree; THG>Wood; >Babcock
+250415 250: OceanWilsons>TIFluid
+250507 250: Atalaya>RoyalMail
+250523 250: Rank>BBGI
+250606 250: Avon>Shanks
+250623 250: Ashoka>BBHealthcare; GammaComm>Ferrexpo; PantheonInfra>NationalExpress; Wickes>THG; AsiaFocus>UrbanLog
+250702 250: WarehouseREIT>DirectLine
+250818 250: Chesnara>Assura
+250916 250: Pinewood>WarehouseREIT
+250917 250: AngloEastern>ApaxGlobal
+250922 100: Burberry>TaylorWimpey; Metlen>Unite
+250922 250: BiopharmaCr>ASOS; JohnsonService>AuctionTech; OakleyCap>Bloomsbury; OxfordBiomed>Burberry; PartnersGrp>CrestN; TaylorWimpey>NextEnergy; Unite>PolarGlobFin
+250924 250: THG>OceanWilsons
+251001 250: Galliford>HendersonEuro
+251002 250: SchroderATR>Deliveroo
+251016 250: IPF>Spirent
+251030 250: Ceres>AlphaGrp
+251124 250: PolarHealth>DiversifiedEn
+251204 250: RTW>Spectris; Utilico>Petershill
+251222 100: BritishLand>WPP
+251222 250: GBGroup>BritishLand; PanAfrican>JupiterEuro; Princes>Foresight; Shawbrook>Paypoint; WPP>Pinewood; AppliedNutr>PRSREIT
