@@ -1,6 +1,6 @@
 # index-membership-benchmark
 
-Data and code for Kim, E. *A Hierarchy-Aware Benchmark for Long-Term Index Membership: Evidence From the S&P 500 and the FTSE 350*.
+Data and code for Kim, E. *The Role of the Top Group in Long-Term Index Membership: Evidence From the S&P 500 and the FTSE 350*.
 
 ## Data
 
